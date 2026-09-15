@@ -1,0 +1,14 @@
+{
+  "title": "Input Guardrails Exercise",
+  "description": "Python exercise on validating command-line input with retry loops and range checks.",
+  "techTags": [
+    "Python"
+  ],
+  "source": "github",
+  "category": "Education",
+  "live_url": "",
+  "repo_name": "Input-Guardrails-Exercise",
+  "repo_link": true,
+  "image": "",
+  "fetch": false
+}
